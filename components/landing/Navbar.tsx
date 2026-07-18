@@ -62,7 +62,7 @@ export function Navbar() {
             className="text-white/80 hover:text-white hover:bg-white/10"
             asChild
           >
-            <a href="#">Entrar</a>
+            <a href="/dashboard">Entrar</a>
           </Button>
           <Button
             className="bg-white text-black hover:bg-white/90 rounded-full px-5"
