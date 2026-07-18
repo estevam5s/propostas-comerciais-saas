@@ -5,19 +5,43 @@ import { Sparkles, Twitter, Linkedin, Github } from 'lucide-react';
 const columns = [
   {
     title: 'Produto',
-    links: ['Recursos', 'Templates', 'Preços', 'Integrações', 'Novidades'],
+    links: [
+      { label: 'Recursos', href: '/recursos' },
+      { label: 'Templates', href: '/templates' },
+      { label: 'Preços', href: '/precos' },
+      { label: 'Integrações', href: '/integracoes' },
+      { label: 'Novidades', href: '/novidades' },
+    ],
   },
   {
     title: 'Empresa',
-    links: ['Sobre', 'Blog', 'Carreiras', 'Imprensa', 'Contato'],
+    links: [
+      { label: 'Sobre', href: '/sobre' },
+      { label: 'Blog', href: '/blog' },
+      { label: 'Carreiras', href: '/carreiras' },
+      { label: 'Imprensa', href: '/imprensa' },
+      { label: 'Contato', href: '/contato' },
+    ],
   },
   {
     title: 'Recursos',
-    links: ['Central de ajuda', 'Documentação', 'API', 'Status', 'Comunidade'],
+    links: [
+      { label: 'Central de ajuda', href: '/central-de-ajuda' },
+      { label: 'Documentação', href: '/documentacao' },
+      { label: 'API', href: '/api-docs' },
+      { label: 'Status', href: '/status' },
+      { label: 'Comunidade', href: '/comunidade' },
+    ],
   },
   {
     title: 'Legal',
-    links: ['Privacidade', 'Termos', 'Segurança', 'LGPD', 'Cookies'],
+    links: [
+      { label: 'Privacidade', href: '/privacidade' },
+      { label: 'Termos', href: '/termos' },
+      { label: 'Segurança', href: '/seguranca' },
+      { label: 'LGPD', href: '/lgpd' },
+      { label: 'Cookies', href: '/cookies' },
+    ],
   },
 ];
 
@@ -60,12 +84,12 @@ export function Footer() {
               </h4>
               <ul className="space-y-3">
                 {col.links.map((link) => (
-                  <li key={link}>
+                  <li key={link.href}>
                     <a
-                      href="#"
+                      href={link.href}
                       className="text-white/40 hover:text-white text-sm transition-colors"
                     >
-                      {link}
+                      {link.label}
                     </a>
                   </li>
                 ))}
