@@ -62,7 +62,7 @@ export function Navbar() {
             className="text-white/80 hover:text-white hover:bg-white/10"
             asChild
           >
-            <a href="/dashboard">Entrar</a>
+            <a href="/login">Entrar</a>
           </Button>
           <Button
             className="bg-white text-black hover:bg-white/90 rounded-full px-5"
@@ -103,7 +103,7 @@ export function Navbar() {
               ))}
               <div className="pt-4 mt-2 border-t border-white/10 flex flex-col gap-3">
                 <Button variant="ghost" className="text-white justify-start" asChild>
-                  <a href="#">Entrar</a>
+                  <a href="/login">Entrar</a>
                 </Button>
                 <Button className="bg-white text-black rounded-full" asChild>
                   <a href="#cta">Começar grátis</a>
