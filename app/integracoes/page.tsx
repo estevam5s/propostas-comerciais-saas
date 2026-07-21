@@ -27,9 +27,9 @@ export default function IntegracoesPage() {
     <MarketingShell>
       <PageHero
         badge="Integrações"
-        title="Conecte a Propora com"
+        title="Conecte a Propostas.ai com"
         highlight="tudo que você usa"
-        subtitle="Mais de 12 integrações nativas e uma API completa para conectar a Propora ao seu stack."
+        subtitle="Mais de 12 integrações nativas e uma API completa para conectar a Propostas.ai ao seu stack."
       />
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

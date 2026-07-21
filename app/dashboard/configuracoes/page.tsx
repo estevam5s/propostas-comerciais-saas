@@ -119,7 +119,7 @@ function PerfilTab() {
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <Field label="Nome"><Input defaultValue="Victor Carvalho" /></Field>
         <Field label="Cargo"><Input defaultValue="Head de Vendas" /></Field>
-        <Field label="E-mail"><Input defaultValue="victor@propora.ai" /></Field>
+        <Field label="E-mail"><Input defaultValue="victor@propostas-comerciais-saas.vercel.app" /></Field>
         <Field label="Telefone"><Input defaultValue="+55 11 98877-6655" /></Field>
       </div>
       <SaveBar />
@@ -133,11 +133,11 @@ function EmpresaTab() {
       <h3 className="text-white font-medium mb-1">Dados da empresa</h3>
       <p className="text-xs text-white/40 mb-6">Informações exibidas nas propostas.</p>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <Field label="Razão social"><Input defaultValue="Propora Tecnologia Ltda" /></Field>
-        <Field label="Nome fantasia"><Input defaultValue="Propora" /></Field>
+        <Field label="Razão social"><Input defaultValue="Propostas.ai Tecnologia Ltda" /></Field>
+        <Field label="Nome fantasia"><Input defaultValue="Propostas.ai" /></Field>
         <Field label="CNPJ"><Input defaultValue="12.345.678/0001-90" /></Field>
-        <Field label="Site"><Input defaultValue="propora.ai" /></Field>
-        <Field label="E-mail comercial"><Input defaultValue="contato@propora.ai" /></Field>
+        <Field label="Site"><Input defaultValue="propostas-comerciais-saas.vercel.app" /></Field>
+        <Field label="E-mail comercial"><Input defaultValue="contato@propostas-comerciais-saas.vercel.app" /></Field>
         <Field label="Telefone"><Input defaultValue="+55 11 3000-0000" /></Field>
       </div>
       <SaveBar />

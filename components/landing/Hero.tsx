@@ -40,7 +40,7 @@ export function Hero() {
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(193,251,212,0.10), transparent 70%)',
+            'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(139,92,246,0.10), transparent 70%)',
         }}
       />
       <div
@@ -48,7 +48,7 @@ export function Hero() {
         className="absolute top-1/4 left-1/2 -translate-x-1/2 h-[600px] w-[600px] rounded-full opacity-40 blur-3xl transition-transform duration-300 ease-out"
         style={{
           background:
-            'radial-gradient(circle, rgba(193,251,212,0.25), transparent 70%)',
+            'radial-gradient(circle, rgba(139,92,246,0.25), transparent 70%)',
         }}
       />
 
@@ -75,8 +75,8 @@ export function Hero() {
             className="group inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 backdrop-blur-md px-4 py-1.5 text-xs text-white/80 hover:border-white/25 transition-colors"
           >
             <span className="flex items-center gap-1.5">
-              <span className="flex h-1.5 w-1.5 rounded-full bg-[#c1fbd4] animate-pulse" />
-              Novo: Geração por IA agora com templates setoriais
+              <span className="flex h-1.5 w-1.5 rounded-full bg-[#a78bfa] animate-pulse" />
+              Novo: gere propostas pelo terminal com a nossa CLI
             </span>
             <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-0.5" />
           </a>
@@ -93,7 +93,7 @@ export function Hero() {
           <br />
           <span className="text-white/40">profissionais em</span>{' '}
           <span className="relative inline-block">
-            <span className="bg-gradient-to-r from-[#c1fbd4] via-white to-[#c1fbd4] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#a78bfa] via-white to-[#a78bfa] bg-clip-text text-transparent">
               minutos
             </span>
             <svg
@@ -104,7 +104,7 @@ export function Hero() {
             >
               <motion.path
                 d="M2 9 Q 75 2, 150 6 T 298 5"
-                stroke="#c1fbd4"
+                stroke="#a78bfa"
                 strokeWidth="2"
                 strokeLinecap="round"
                 initial={{ pathLength: 0 }}
@@ -125,9 +125,9 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.25 }}
           className="mt-8 mx-auto max-w-2xl text-center text-lg text-white/60 leading-relaxed text-balance"
         >
-          A plataforma que transforma conversas com clientes em propostas
-          comerciais elegantes, com PDFs profissionais, assinatura digital,
-          CRM e analytics — tudo em um só lugar.
+          Descreva o cliente e o escopo — a IA da NVIDIA escreve a proposta
+          inteira em segundos. Editor com blocos, PDF white-label e uma CLI
+          para gerar propostas direto do seu terminal.
         </motion.p>
 
         {/* CTAs */}
@@ -142,7 +142,7 @@ export function Hero() {
             className="group rounded-full bg-white text-black hover:bg-white/90 px-7 h-12 text-base shadow-glow-white"
             asChild
           >
-            <a href="#cta" className="flex items-center gap-2">
+            <a href="/login" className="flex items-center gap-2">
               Começar agora — é grátis
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
@@ -153,7 +153,7 @@ export function Hero() {
             className="group rounded-full text-white hover:bg-white/10 px-7 h-12 text-base border border-white/15"
             asChild
           >
-            <a href="#demo" className="flex items-center gap-2">
+            <a href="/login" className="flex items-center gap-2">
               <Play className="h-4 w-4 fill-white" />
               Ver demonstração
             </a>
@@ -168,13 +168,13 @@ export function Hero() {
           className="mt-6 text-center text-xs text-white/40 flex items-center justify-center gap-4 flex-wrap"
         >
           <span className="flex items-center gap-1.5">
-            <Check className="h-3 w-3 text-[#c1fbd4]" /> Sem cartão de crédito
+            <Check className="h-3 w-3 text-[#a78bfa]" /> Sem cartão de crédito
           </span>
           <span className="flex items-center gap-1.5">
-            <Check className="h-3 w-3 text-[#c1fbd4]" /> 14 dias grátis
+            <Check className="h-3 w-3 text-[#a78bfa]" /> 7 dias grátis
           </span>
           <span className="flex items-center gap-1.5">
-            <Check className="h-3 w-3 text-[#c1fbd4]" /> Cancele quando quiser
+            <Check className="h-3 w-3 text-[#a78bfa]" /> Cancele quando quiser
           </span>
         </motion.p>
 
@@ -191,7 +191,7 @@ export function Hero() {
             style={{ transformStyle: 'preserve-3d' }}
           >
             {/* Glow behind */}
-            <div className="absolute -inset-4 bg-gradient-to-r from-[#c1fbd4]/20 via-transparent to-[#c1fbd4]/20 blur-3xl opacity-60" />
+            <div className="absolute -inset-4 bg-gradient-to-r from-[#a78bfa]/20 via-transparent to-[#a78bfa]/20 blur-3xl opacity-60" />
 
             {/* Browser window */}
             <div className="relative rounded-xl overflow-hidden border border-white/15 card-shadow-dark bg-[#0a0a0a]">
@@ -203,7 +203,7 @@ export function Hero() {
                   <div className="h-3 w-3 rounded-full bg-white/15" />
                 </div>
                 <div className="mx-auto flex items-center gap-2 rounded-md bg-white/5 px-3 py-1 text-[11px] text-white/40">
-                  app.propora.ai/proposta/nova
+                  app.propostas.ai/gerar
                 </div>
               </div>
 
@@ -212,8 +212,8 @@ export function Hero() {
                 {/* Sidebar */}
                 <div className="col-span-3 border-r border-white/10 p-4 hidden sm:block">
                   <div className="flex items-center gap-2 mb-6">
-                    <div className="h-7 w-7 rounded-md bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0]" />
-                    <div className="text-sm text-white font-medium">Propora</div>
+                    <div className="h-7 w-7 rounded-md bg-gradient-to-br from-[#a78bfa] to-[#7c3aed]" />
+                    <div className="text-sm text-white font-medium">Propostas.ai</div>
                   </div>
                   <div className="space-y-1">
                     {[
@@ -251,7 +251,7 @@ export function Hero() {
                       <div className="h-8 px-3 rounded-md border border-white/15 text-xs text-white/70 flex items-center">
                         Rascunho
                       </div>
-                      <div className="h-8 px-3 rounded-md bg-[#c1fbd4] text-black text-xs font-medium flex items-center gap-1.5">
+                      <div className="h-8 px-3 rounded-md bg-[#a78bfa] text-black text-xs font-medium flex items-center gap-1.5">
                         <Sparkles className="h-3 w-3" />
                         Gerar com IA
                       </div>
@@ -261,7 +261,7 @@ export function Hero() {
                   {/* AI prompt box */}
                   <div className="rounded-lg border border-white/10 bg-white/5 p-4 mb-5">
                     <div className="flex items-start gap-3">
-                      <div className="h-8 w-8 rounded-md bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center shrink-0">
+                      <div className="h-8 w-8 rounded-md bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center shrink-0">
                         <Sparkles className="h-4 w-4 text-black" />
                       </div>
                       <div className="flex-1">
@@ -330,7 +330,7 @@ export function Hero() {
             >
               <div className="glass rounded-xl p-4 w-56 card-shadow-dark">
                 <div className="flex items-center gap-2 mb-3">
-                  <div className="h-7 w-7 rounded-md bg-[#c1fbd4] flex items-center justify-center">
+                  <div className="h-7 w-7 rounded-md bg-[#a78bfa] flex items-center justify-center">
                     <Check className="h-4 w-4 text-black" strokeWidth={3} />
                   </div>
                   <div className="text-xs text-white/80">Assinatura digital</div>
@@ -338,7 +338,7 @@ export function Hero() {
                 <div className="text-[10px] text-white/50">
                   Cliente assinou há 2 minutos
                 </div>
-                <div className="mt-2 h-8 rounded-md bg-white/10 flex items-center justify-center text-[10px] text-[#c1fbd4]">
+                <div className="mt-2 h-8 rounded-md bg-white/10 flex items-center justify-center text-[10px] text-[#a78bfa]">
                   Documento assinado
                 </div>
               </div>
@@ -359,7 +359,7 @@ export function Hero() {
                   {[40, 55, 35, 70, 60, 85, 68].map((h, i) => (
                     <div
                       key={i}
-                      className="flex-1 rounded-sm bg-gradient-to-t from-[#c1fbd4]/40 to-[#c1fbd4]"
+                      className="flex-1 rounded-sm bg-gradient-to-t from-[#a78bfa]/40 to-[#a78bfa]"
                       style={{ height: `${h}%` }}
                     />
                   ))}

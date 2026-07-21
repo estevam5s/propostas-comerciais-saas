@@ -25,7 +25,7 @@ export default function SobrePage() {
         badge="Sobre nós"
         title="Estamos construindo o futuro da"
         highlight="venda B2B"
-        subtitle="A Propora nasceu de uma frustração simples: criar propostas comerciais não deveria levar horas. Hoje, milhares de empresas usam nossa plataforma para vender mais e melhor."
+        subtitle="A Propostas.ai nasceu de uma frustração simples: criar propostas comerciais não deveria levar horas. Hoje, milhares de empresas usam nossa plataforma para vender mais e melhor."
       />
       <section className="pb-16">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

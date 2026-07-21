@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Propora — Propostas comerciais com IA',
-    short_name: 'Propora',
+    name: 'Propostas.ai — Propostas comerciais com IA',
+    short_name: 'Propostas.ai',
     description:
       'Crie propostas comerciais profissionais em minutos com Inteligência Artificial.',
     start_url: '/',

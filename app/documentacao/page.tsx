@@ -22,7 +22,7 @@ export default function DocumentacaoPage() {
         badge="Documentação"
         title="Documentação para"
         highlight="desenvolvedores"
-        subtitle="Tudo que você precisa para integrar a Propora ao seu stack — API REST, webhooks e SDKs."
+        subtitle="Tudo que você precisa para integrar a Propostas.ai ao seu stack — API REST, webhooks e SDKs."
       />
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
@@ -41,7 +41,7 @@ export default function DocumentacaoPage() {
               </div>
               <span className="text-xs text-white/40 ml-2">Exemplo: criar proposta via API</span>
             </div>
-            <pre className="p-6 text-sm text-white/80 overflow-x-auto leading-relaxed"><code>{`curl -X POST https://api.propora.ai/v1/propostas \\
+            <pre className="p-6 text-sm text-white/80 overflow-x-auto leading-relaxed"><code>{`curl -X POST https://api.propostas-comerciais-saas.vercel.app/v1/propostas \\
   -H "Authorization: Bearer sk_live_..." \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -55,7 +55,7 @@ export default function DocumentacaoPage() {
 {
   "id": "prp_2026_0148",
   "status": "rascunho",
-  "url": "https://app.propora.ai/p/prp_2026_0148"
+  "url": "https://app.propostas-comerciais-saas.vercel.app/p/prp_2026_0148"
 }`}</code></pre>
           </div>
         </div>

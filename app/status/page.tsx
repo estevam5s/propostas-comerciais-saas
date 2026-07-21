@@ -32,7 +32,7 @@ export default function StatusPage() {
         badge="Status"
         title="Status do"
         highlight="sistema"
-        subtitle="Acompanhe a disponibilidade de cada serviço da Propora em tempo real."
+        subtitle="Acompanhe a disponibilidade de cada serviço da Propostas.ai em tempo real."
       />
       <section className="pb-16">
         <div className="mx-auto max-w-3xl px-6 lg:px-8">

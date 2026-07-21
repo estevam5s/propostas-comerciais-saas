@@ -13,7 +13,7 @@ export function Demo() {
         className="absolute inset-0 opacity-40"
         style={{
           background:
-            'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(193,251,212,0.06), transparent 70%)',
+            'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(139,92,246,0.06), transparent 70%)',
         }}
       />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
@@ -57,12 +57,12 @@ export function Demo() {
                     <div className="h-2.5 w-2.5 rounded-full bg-white/15" />
                   </div>
                   <div className="mx-auto text-[10px] text-white/30">
-                    propora.ai/p/acme-studios
+                    propostas-comerciais-saas.vercel.app/p/acme-studios
                   </div>
                 </div>
                 <div className="p-8 min-h-[320px] bg-gradient-to-br from-white/[0.02] to-transparent">
                   <div className="flex items-center justify-between mb-6">
-                    <div className="h-8 w-8 rounded-md bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0]" />
+                    <div className="h-8 w-8 rounded-md bg-gradient-to-br from-[#a78bfa] to-[#7c3aed]" />
                     <div className="text-[10px] text-white/40">
                       Proposta #1024
                     </div>
@@ -91,7 +91,7 @@ export function Demo() {
                   </div>
                   <div className="flex items-center justify-between pt-4 border-t border-white/10">
                     <div className="text-xs text-white/40">Total</div>
-                    <div className="text-xl font-display text-[#c1fbd4]">
+                    <div className="text-xl font-display text-[#a78bfa]">
                       R$ 24.800
                     </div>
                   </div>
@@ -117,7 +117,7 @@ export function Demo() {
                 <div className="rounded-[20px] border border-white/15 bg-[#0a0a0a] p-3 card-shadow-dark w-56">
                   <div className="rounded-xl overflow-hidden bg-white/[0.02]">
                     <div className="p-4">
-                      <div className="h-6 w-6 rounded-md bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] mb-3" />
+                      <div className="h-6 w-6 rounded-md bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] mb-3" />
                       <div className="text-sm text-white font-medium mb-1">
                         Proposta
                       </div>
@@ -133,7 +133,7 @@ export function Demo() {
                           <div className="h-1 w-full bg-white/10 rounded-full" />
                         </div>
                       </div>
-                      <div className="rounded bg-[#c1fbd4] text-black text-[10px] font-medium py-2 text-center">
+                      <div className="rounded bg-[#a78bfa] text-black text-[10px] font-medium py-2 text-center">
                         Assinar proposta
                       </div>
                     </div>
@@ -154,7 +154,7 @@ export function Demo() {
                       <div className="h-1 w-8 bg-white/20 rounded-full" />
                     </div>
                     <div className="p-3">
-                      <div className="h-5 w-5 rounded bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] mb-2" />
+                      <div className="h-5 w-5 rounded bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] mb-2" />
                       <div className="text-[10px] text-white font-medium mb-1">
                         Proposta
                       </div>
@@ -170,7 +170,7 @@ export function Demo() {
                           <div className="h-0.5 w-full bg-white/10 rounded-full" />
                         </div>
                       </div>
-                      <div className="rounded bg-[#c1fbd4] text-black text-[8px] font-medium py-1.5 text-center">
+                      <div className="rounded bg-[#a78bfa] text-black text-[8px] font-medium py-1.5 text-center">
                         Assinar
                       </div>
                     </div>

@@ -10,9 +10,9 @@ const assets = [
 ];
 
 const releases = [
-  { date: '15 jul 2026', title: 'Propora levanta R$ 25M em série A liderada pela Ribbit Capital', excerpt: 'Rodada será usada para expandir operação internacional e investir em IA.' },
-  { date: '08 maio 2026', title: 'Propora atinge marca de 1.000 empresas clientes ativas', excerpt: 'Plataforma ultrapassa 148 mil propostas criadas em 18 meses de operação.' },
-  { date: '20 mar 2026', title: 'Propora lança geração de propostas por IA no Brasil', excerpt: 'Recurso usa LLMs proprietários para gerar propostas comerciais completas em segundos.' },
+  { date: '15 jul 2026', title: 'Propostas.ai levanta R$ 25M em série A liderada pela Ribbit Capital', excerpt: 'Rodada será usada para expandir operação internacional e investir em IA.' },
+  { date: '08 maio 2026', title: 'Propostas.ai atinge marca de 1.000 empresas clientes ativas', excerpt: 'Plataforma ultrapassa 148 mil propostas criadas em 18 meses de operação.' },
+  { date: '20 mar 2026', title: 'Propostas.ai lança geração de propostas por IA no Brasil', excerpt: 'Recurso usa LLMs proprietários para gerar propostas comerciais completas em segundos.' },
 ];
 
 export const metadata = { title: 'Imprensa' };
@@ -59,7 +59,7 @@ export default function ImprensaPage() {
             <Mail className="h-6 w-6 text-[#c1fbd4] mx-auto mb-3" />
             <h3 className="text-white font-medium mb-1">Contato para imprensa</h3>
             <p className="text-sm text-white/50 mb-3">Para entrevistas, citações e materiais</p>
-            <a href="mailto:imprensa@propora.ai" className="text-[#c1fbd4] hover:underline text-sm">imprensa@propora.ai</a>
+            <a href="mailto:imprensa@propostas-comerciais-saas.vercel.app" className="text-[#c1fbd4] hover:underline text-sm">imprensa@propostas-comerciais-saas.vercel.app</a>
           </div>
         </div>
       </section>

@@ -76,6 +76,7 @@ export async function gerarProposta(briefing: Briefing, modelo: 'padrao' | 'avan
           { role: 'system', content: SYSTEM },
           { role: 'user', content: buildUserPrompt(briefing) },
         ],
+        response_format: { type: 'json_object' },
         temperature: 0.6,
         max_tokens: 3000,
       }),

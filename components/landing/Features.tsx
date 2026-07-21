@@ -100,7 +100,7 @@ export function Features() {
             <span className="text-white/40">precisa</span>
           </h2>
           <p className="mt-5 text-white/50 text-lg leading-relaxed">
-            Da primeira conversa à assinatura, a Propora cobre o ciclo completo
+            Da primeira conversa à assinatura, a Propostas.ai cobre o ciclo completo
             de vendas com ferramentas pensadas para converter.
           </p>
         </motion.div>
@@ -115,14 +115,14 @@ export function Features() {
               transition={{ duration: 0.5, delay: (i % 3) * 0.08 }}
               className={`group relative rounded-2xl border p-6 hover:-translate-y-1 transition-all duration-300 ${
                 f.accent
-                  ? 'border-[#c1fbd4]/30 bg-gradient-to-b from-[#c1fbd4]/[0.06] to-transparent'
+                  ? 'border-[#a78bfa]/30 bg-gradient-to-b from-[#a78bfa]/[0.06] to-transparent'
                   : 'border-white/10 bg-white/[0.02] hover:border-white/20'
               }`}
             >
               <div
                 className={`h-11 w-11 rounded-xl flex items-center justify-center mb-4 ${
                   f.accent
-                    ? 'bg-[#c1fbd4] text-black'
+                    ? 'bg-[#a78bfa] text-black'
                     : 'bg-white/5 border border-white/10 text-white/80'
                 }`}
               >

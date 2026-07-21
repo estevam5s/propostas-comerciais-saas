@@ -29,7 +29,7 @@ export default function CentralDeAjudaPage() {
         badge="Central de ajuda"
         title="Como podemos"
         highlight="ajudar?"
-        subtitle="Guias, tutoriais e respostas para as perguntas mais frequentes sobre a Propora."
+        subtitle="Guias, tutoriais e respostas para as perguntas mais frequentes sobre a Propostas.ai."
       />
       <section className="pb-16">
         <div className="mx-auto max-w-3xl px-6 lg:px-8 mb-16">

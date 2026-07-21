@@ -42,7 +42,7 @@ const plans = [
 const faqs = [
   { q: 'Posso trocar de plano a qualquer momento?', a: 'Sim. Você pode fazer upgrade ou downgrade quando quiser. A cobrança é ajustada proporcionalmente.' },
   { q: 'O plano gratuito expira?', a: 'Não. O plano Free é gratuito para sempre, com limite de 3 propostas por mês.' },
-  { q: 'Como funciona a assinatura digital?', a: 'A assinatura via Propora atende aos requisitos da MP 2.200-2 e da Lei 14.063/2020, com trilha de auditoria completa.' },
+  { q: 'Como funciona a assinatura digital?', a: 'A assinatura via Propostas.ai atende aos requisitos da MP 2.200-2 e da Lei 14.063/2020, com trilha de auditoria completa.' },
   { q: 'Vocês oferecem desconto anual?', a: 'Sim. Planos anuais têm 20% de desconto em relação ao mensal. Fale com nosso time comercial.' },
 ];
 

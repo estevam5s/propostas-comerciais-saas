@@ -25,11 +25,11 @@ export function MarketingHeader() {
     >
       <nav className="mx-auto max-w-7xl px-6 lg:px-8 h-16 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2.5 group">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center shadow-glow-green">
+          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center shadow-glow-green">
             <Sparkles className="h-4 w-4 text-black" strokeWidth={2.5} />
           </div>
           <span className="font-display text-lg tracking-tight text-white">
-            Propora
+            Propostas.ai
           </span>
         </Link>
         <div className="flex items-center gap-3">
@@ -101,10 +101,10 @@ export function MarketingFooter() {
         <div className="grid grid-cols-2 md:grid-cols-6 gap-8 lg:gap-12">
           <div className="col-span-2 md:col-span-2">
             <Link href="/" className="flex items-center gap-2.5 mb-4">
-              <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center">
+              <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center">
                 <Sparkles className="h-4 w-4 text-black" strokeWidth={2.5} />
               </div>
-              <span className="font-display text-lg text-white">Propora</span>
+              <span className="font-display text-lg text-white">Propostas.ai</span>
             </Link>
             <p className="text-white/40 text-sm leading-relaxed max-w-xs">
               A plataforma de geração de propostas comerciais com IA para
@@ -131,11 +131,11 @@ export function MarketingFooter() {
         </div>
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-xs">
-            © {new Date().getFullYear()} Propora Tecnologia Ltda. Todos os direitos reservados.
+            © {new Date().getFullYear()} Propostas.ai Tecnologia Ltda. Todos os direitos reservados.
           </p>
           <div className="flex items-center gap-4 text-xs text-white/40">
             <span className="flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#c1fbd4] animate-pulse" />
+              <span className="h-1.5 w-1.5 rounded-full bg-[#a78bfa] animate-pulse" />
               Todos os sistemas operacionais
             </span>
             <span>·</span>
@@ -174,7 +174,7 @@ export function PageHero({
         className="absolute inset-0 opacity-50"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(193,251,212,0.08), transparent 70%)',
+            'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(139,92,246,0.08), transparent 70%)',
         }}
       />
       <div className="relative mx-auto max-w-3xl px-6 lg:px-8 text-center">
@@ -194,7 +194,7 @@ export function PageHero({
         >
           {title}{' '}
           {highlight && (
-            <span className="bg-gradient-to-r from-[#c1fbd4] to-white bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#a78bfa] to-white bg-clip-text text-transparent">
               {highlight}
             </span>
           )}

@@ -44,13 +44,13 @@ export function Benefits() {
             <span className="text-white/40">outra dimensão</span>
           </h2>
           <p className="mt-5 text-white/50 text-lg leading-relaxed">
-            Veja o que muda quando você troca o processo manual pela Propora.
+            Veja o que muda quando você troca o processo manual pela Propostas.ai.
           </p>
         </motion.div>
 
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 relative">
           {/* Arrow connector */}
-          <div className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 h-12 w-12 rounded-full bg-[#c1fbd4] items-center justify-center shadow-glow-green">
+          <div className="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 h-12 w-12 rounded-full bg-[#a78bfa] items-center justify-center shadow-glow-green">
             <ArrowRight className="h-5 w-5 text-black" strokeWidth={2.5} />
           </div>
 
@@ -83,15 +83,15 @@ export function Benefits() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="rounded-2xl border border-[#c1fbd4]/30 bg-gradient-to-b from-[#c1fbd4]/[0.06] to-transparent p-7"
+            className="rounded-2xl border border-[#a78bfa]/30 bg-gradient-to-b from-[#a78bfa]/[0.06] to-transparent p-7"
           >
-            <div className="text-xs uppercase tracking-[0.2em] text-[#c1fbd4] mb-5">
+            <div className="text-xs uppercase tracking-[0.2em] text-[#a78bfa] mb-5">
               Depois
             </div>
             <ul className="space-y-4">
               {after.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-white">
-                  <div className="h-5 w-5 rounded-full bg-[#c1fbd4] flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="h-5 w-5 rounded-full bg-[#a78bfa] flex items-center justify-center shrink-0 mt-0.5">
                     <Check className="h-3 w-3 text-black" strokeWidth={3} />
                   </div>
                   <span className="text-sm leading-relaxed">{item}</span>

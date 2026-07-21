@@ -29,7 +29,7 @@ export default function RecursosPage() {
         badge="Recursos"
         title="Tudo que sua operação comercial"
         highlight="precisa"
-        subtitle="Da primeira conversa à assinatura, a Propora cobre o ciclo completo de vendas com ferramentas pensadas para converter."
+        subtitle="Da primeira conversa à assinatura, a Propostas.ai cobre o ciclo completo de vendas com ferramentas pensadas para converter."
       />
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">

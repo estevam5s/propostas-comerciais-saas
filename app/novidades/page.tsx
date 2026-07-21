@@ -19,7 +19,7 @@ export default function NovidadesPage() {
         badge="Novidades"
         title="O que estamos"
         highlight="construindo"
-        subtitle="Atualizações, novos recursos e melhorias — tudo que muda na Propora, em um só lugar."
+        subtitle="Atualizações, novos recursos e melhorias — tudo que muda na Propostas.ai, em um só lugar."
       />
       <section className="pb-24">
         <div className="mx-auto max-w-3xl px-6 lg:px-8 space-y-4">

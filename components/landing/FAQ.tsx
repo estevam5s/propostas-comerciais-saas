@@ -10,12 +10,12 @@ import { motion } from 'framer-motion';
 
 const faqs = [
   {
-    q: 'Preciso saber escrever propostas para usar a Propora?',
+    q: 'Preciso saber escrever propostas para usar a Propostas.ai?',
     a: 'Não. Você descreve a oportunidade em linguagem natural e a IA estrutura a proposta inteira — escopo, copy, preço e condições. Você revisa e envia.',
   },
   {
     q: 'A assinatura digital tem validade jurídica?',
-    a: 'Sim. A assinatura via Propora atende aos requisitos da MP 2.200-2 (ICP-Brasil) e da Lei 14.063/2020, com trilha de auditoria completa para cada documento.',
+    a: 'Sim. A assinatura via Propostas.ai atende aos requisitos da MP 2.200-2 (ICP-Brasil) e da Lei 14.063/2020, com trilha de auditoria completa para cada documento.',
   },
   {
     q: 'Posso usar a identidade visual da minha empresa?',
@@ -31,11 +31,11 @@ const faqs = [
   },
   {
     q: 'Funciona para qualquer tipo de negócio?',
-    a: 'A Propora tem templates setoriais para agências, consultorias, SaaS, construção civil, serviços jurídicos e mais. Você também pode criar seus próprios templates.',
+    a: 'A Propostas.ai tem templates setoriais para agências, consultorias, SaaS, construção civil, serviços jurídicos e mais. Você também pode criar seus próprios templates.',
   },
   {
     q: 'Posso integrar com meu CRM atual?',
-    a: 'A Propora já nasce com CRM integrado. Para CRMs externos, oferecemos integração via API e webhooks nos planos pagos.',
+    a: 'A Propostas.ai já nasce com CRM integrado. Para CRMs externos, oferecemos integração via API e webhooks nos planos pagos.',
   },
   {
     q: 'Meus dados estão seguros?',

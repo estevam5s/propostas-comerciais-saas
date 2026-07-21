@@ -27,7 +27,7 @@ export function LegalPage({
             {sections.map((s, i) => (
               <div key={i} className="group">
                 <h2 className="text-white font-display text-xl mb-3 flex items-baseline gap-2">
-                  <span className="text-[#c1fbd4]/40 text-sm font-mono">
+                  <span className="text-[#a78bfa]/40 text-sm font-mono">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   {s.heading}
@@ -39,7 +39,7 @@ export function LegalPage({
           <div className="mt-12 pt-8 border-t border-white/10">
             <p className="text-sm text-white/40">
               Dúvidas sobre este documento?{' '}
-              <a href="/contato" className="text-[#c1fbd4] hover:underline">
+              <a href="/contato" className="text-[#a78bfa] hover:underline">
                 Fale conosco
               </a>
               .

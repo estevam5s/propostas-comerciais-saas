@@ -6,10 +6,10 @@ import { AuthProvider } from '@/lib/auth-context';
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://propora.ai'),
+  metadataBase: new URL('https://propostas-comerciais-saas.vercel.app'),
   title: {
-    default: 'Propora — Propostas comerciais profissionais geradas por IA em minutos',
-    template: '%s | Propora',
+    default: 'Propostas.ai — Propostas comerciais profissionais geradas por IA em minutos',
+    template: '%s | Propostas.ai',
   },
   description:
     'Crie propostas comerciais profissionais em minutos com Inteligência Artificial. Geração por IA, PDFs profissionais, assinatura digital, CRM, analytics e compartilhamento por link.',
@@ -23,18 +23,18 @@ export const metadata: Metadata = {
     'proposta comercial automática',
     'PDF profissional',
   ],
-  authors: [{ name: 'Propora' }],
-  creator: 'Propora',
-  publisher: 'Propora',
+  authors: [{ name: 'Propostas.ai' }],
+  creator: 'Propostas.ai',
+  publisher: 'Propostas.ai',
   alternates: {
-    canonical: 'https://propora.ai',
+    canonical: 'https://propostas-comerciais-saas.vercel.app',
   },
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
-    url: 'https://propora.ai',
-    siteName: 'Propora',
-    title: 'Propora — Propostas comerciais profissionais geradas por IA em minutos',
+    url: 'https://propostas-comerciais-saas.vercel.app',
+    siteName: 'Propostas.ai',
+    title: 'Propostas.ai — Propostas comerciais profissionais geradas por IA em minutos',
     description:
       'Crie propostas comerciais profissionais em minutos com Inteligência Artificial. Geração por IA, PDFs profissionais, assinatura digital, CRM, analytics e compartilhamento por link.',
     images: [
@@ -42,13 +42,13 @@ export const metadata: Metadata = {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Propora — Propostas comerciais com IA',
+        alt: 'Propostas.ai — Propostas comerciais com IA',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Propora — Propostas comerciais com IA',
+    title: 'Propostas.ai — Propostas comerciais com IA',
     description:
       'Crie propostas comerciais profissionais em minutos com Inteligência Artificial.',
     images: ['/og-image.png'],
@@ -67,14 +67,14 @@ export const metadata: Metadata = {
   },
   manifest: '/manifest.webmanifest',
   icons: {
-    icon: '/favicon.ico',
-    apple: '/apple-icon.png',
+    icon: '/logo.svg',
+    apple: '/logo.svg',
   },
   category: 'technology',
 };
 
 export const viewport = {
-  themeColor: '#000000',
+  themeColor: '#0d0b16',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -83,7 +83,7 @@ export const viewport = {
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  name: 'Propora',
+  name: 'Propostas.ai',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Web',
   description:
@@ -95,7 +95,7 @@ const jsonLd = {
   },
   publisher: {
     '@type': 'Organization',
-    name: 'Propora',
+    name: 'Propostas.ai',
   },
   aggregateRating: {
     '@type': 'AggregateRating',

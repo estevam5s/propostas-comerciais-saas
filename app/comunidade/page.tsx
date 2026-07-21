@@ -4,8 +4,8 @@ import { Users, MessageSquare, Lightbulb, ArrowRight, Star, Heart } from 'lucide
 
 const features = [
   { icon: MessageSquare, title: 'Discussões', desc: 'Tire dúvidas e compartilhe estratégias com outros vendedores.' },
-  { icon: Lightbulb, title: 'Sugestões', desc: 'Vote em novos recursos e influencie o roadmap da Propora.' },
-  { icon: Users, title: 'Eventos', desc: 'Meetups online e presenciais para a comunidade Propora.' },
+  { icon: Lightbulb, title: 'Sugestões', desc: 'Vote em novos recursos e influencie o roadmap da Propostas.ai.' },
+  { icon: Users, title: 'Eventos', desc: 'Meetups online e presenciais para a comunidade Propostas.ai.' },
   { icon: Star, title: 'Templates da comunidade', desc: 'Compartilhe e use templates criados por outros usuários.' },
 ];
 

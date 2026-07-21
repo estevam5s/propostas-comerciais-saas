@@ -36,11 +36,11 @@ export function Navbar() {
     >
       <nav className="mx-auto max-w-7xl px-6 lg:px-8 h-16 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2.5 group">
-          <div className="relative h-8 w-8 rounded-lg bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center shadow-glow-green">
+          <div className="relative h-8 w-8 rounded-lg bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center shadow-glow-green">
             <Sparkles className="h-4 w-4 text-black" strokeWidth={2.5} />
           </div>
           <span className="font-display text-lg tracking-tight text-white">
-            Propora
+            Propostas.ai
           </span>
         </a>
 

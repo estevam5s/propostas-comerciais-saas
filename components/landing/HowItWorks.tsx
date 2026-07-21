@@ -49,7 +49,7 @@ export function HowItWorks() {
           </div>
           <h2 className="font-display text-4xl lg:text-5xl text-white tracking-tight text-balance leading-[1.1]">
             Da conversa à assinatura em{' '}
-            <span className="bg-gradient-to-r from-[#c1fbd4] to-white bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#a78bfa] to-white bg-clip-text text-transparent">
               quatro passos
             </span>
           </h2>
@@ -94,13 +94,13 @@ export function HowItWorks() {
                 </div>
 
                 <div className="relative hidden md:flex justify-center md:[direction:ltr]">
-                  <div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 h-4 w-4 rounded-full bg-[#c1fbd4] shadow-glow-green ring-4 ring-black" />
+                  <div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 h-4 w-4 rounded-full bg-[#a78bfa] shadow-glow-green ring-4 ring-black" />
                   <motion.div
                     whileHover={{ scale: 1.05, rotateY: 8 }}
                     className="h-24 w-24 rounded-2xl border border-white/15 bg-gradient-to-br from-white/[0.06] to-transparent flex items-center justify-center preserve-3d"
                   >
                     <step.icon
-                      className="h-9 w-9 text-[#c1fbd4]"
+                      className="h-9 w-9 text-[#a78bfa]"
                       strokeWidth={1.5}
                     />
                   </motion.div>
@@ -108,7 +108,7 @@ export function HowItWorks() {
 
                 {/* Mobile icon */}
                 <div className="md:hidden absolute left-0 top-0 h-12 w-12 rounded-xl border border-white/15 bg-white/5 flex items-center justify-center">
-                  <step.icon className="h-5 w-5 text-[#c1fbd4]" strokeWidth={1.5} />
+                  <step.icon className="h-5 w-5 text-[#a78bfa]" strokeWidth={1.5} />
                 </div>
               </motion.div>
             ))}

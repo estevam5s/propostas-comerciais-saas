@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://propora.ai/sitemap.xml',
-    host: 'https://propora.ai',
+    sitemap: 'https://propostas-comerciais-saas.vercel.app/sitemap.xml',
+    host: 'https://propostas-comerciais-saas.vercel.app',
   };
 }

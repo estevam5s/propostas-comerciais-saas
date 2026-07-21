@@ -14,7 +14,7 @@ export function CTA() {
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 50% 50%, rgba(193,251,212,0.12), transparent 70%)',
+            'radial-gradient(ellipse 80% 60% at 50% 50%, rgba(139,92,246,0.12), transparent 70%)',
         }}
       />
       <div className="absolute inset-0 noise-bg opacity-40" />
@@ -26,14 +26,14 @@ export function CTA() {
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#c1fbd4]/30 bg-[#c1fbd4]/10 px-3 py-1 text-xs text-[#c1fbd4] mb-6">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#a78bfa]/30 bg-[#a78bfa]/10 px-3 py-1 text-xs text-[#a78bfa] mb-6">
             <Sparkles className="h-3.5 w-3.5" />
             Comece hoje
           </div>
 
           <h2 className="font-display text-5xl lg:text-6xl text-white tracking-tight text-balance leading-[1.05]">
             Sua próxima proposta pode sair{' '}
-            <span className="bg-gradient-to-r from-[#c1fbd4] via-white to-[#c1fbd4] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#a78bfa] via-white to-[#a78bfa] bg-clip-text text-transparent">
               em minutos
             </span>
           </h2>

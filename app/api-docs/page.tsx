@@ -19,7 +19,7 @@ export default function ApiDocsPage() {
       <PageHero
         badge="API"
         title="API REST da"
-        highlight="Propora"
+        highlight="Propostas.ai"
         subtitle="Integre propostas, clientes e eventos ao seu sistema. Documentação completa, SDKs e exemplos."
       />
       <section className="pb-24">
@@ -54,7 +54,7 @@ Authorization: Bearer sk_live_...
               </div>
               <pre className="p-5 text-sm text-white/80 overflow-x-auto"><code>{`POST https://seu-endpoint.com/webhook
 Content-Type: application/json
-X-Propora-Signature: sha256=...
+X-Propostas.ai-Signature: sha256=...
 
 {
   "event": "proposta.assinada",

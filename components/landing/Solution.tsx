@@ -33,7 +33,7 @@ export function Solution() {
         className="absolute inset-0 opacity-60"
         style={{
           background:
-            'radial-gradient(ellipse 70% 50% at 50% 0%, rgba(193,251,212,0.08), transparent 70%)',
+            'radial-gradient(ellipse 70% 50% at 50% 0%, rgba(139,92,246,0.08), transparent 70%)',
         }}
       />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
@@ -44,18 +44,18 @@ export function Solution() {
           transition={{ duration: 0.6 }}
           className="max-w-2xl mx-auto text-center"
         >
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#c1fbd4]/20 bg-[#c1fbd4]/5 px-3 py-1 text-xs text-[#c1fbd4] mb-5">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#a78bfa]/20 bg-[#a78bfa]/5 px-3 py-1 text-xs text-[#a78bfa] mb-5">
             <Sparkles className="h-3.5 w-3.5" />
             A solução
           </div>
           <h2 className="font-display text-4xl lg:text-5xl text-white tracking-tight text-balance leading-[1.1]">
             Uma plataforma que faz a proposta{' '}
-            <span className="bg-gradient-to-r from-[#c1fbd4] to-white bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[#a78bfa] to-white bg-clip-text text-transparent">
               por você
             </span>
           </h2>
           <p className="mt-5 text-white/50 text-lg leading-relaxed">
-            A Propora substitui o trabalho manual por um fluxo inteligente que
+            A Propostas.ai substitui o trabalho manual por um fluxo inteligente que
             escreve, envia, acompanha e fecha — enquanto você foca no cliente.
           </p>
         </motion.div>
@@ -71,8 +71,8 @@ export function Solution() {
               className="rounded-2xl border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-7"
             >
               <div className="flex items-center gap-3 mb-4">
-                <div className="h-8 w-8 rounded-full bg-[#c1fbd4]/10 border border-[#c1fbd4]/30 flex items-center justify-center">
-                  <Check className="h-4 w-4 text-[#c1fbd4]" strokeWidth={2.5} />
+                <div className="h-8 w-8 rounded-full bg-[#a78bfa]/10 border border-[#a78bfa]/30 flex items-center justify-center">
+                  <Check className="h-4 w-4 text-[#a78bfa]" strokeWidth={2.5} />
                 </div>
                 <span className="text-xs text-white/40 font-mono">
                   0{i + 1}

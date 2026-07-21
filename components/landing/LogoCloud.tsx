@@ -24,7 +24,7 @@ export function LogoCloud() {
           transition={{ duration: 0.6 }}
           className="text-center text-xs uppercase tracking-[0.2em] text-white/40 mb-10"
         >
-          Empresas que confiam na Propora
+          Empresas que confiam na Propostas.ai
         </motion.p>
 
         <div className="relative overflow-hidden">

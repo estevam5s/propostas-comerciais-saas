@@ -13,7 +13,7 @@ const testimonials = [
   },
   {
     quote:
-      'A IA da Propora entende o contexto da venda melhor que muito estagiário. As propostas saem prontas, elegantes e com a nossa cara.',
+      'A IA da Propostas.ai entende o contexto da venda melhor que muito estagiário. As propostas saem prontas, elegantes e com a nossa cara.',
     name: 'Rafael Andrade',
     role: 'CEO · Vertex Digital',
     initials: 'RA',
@@ -34,7 +34,7 @@ const testimonials = [
   },
   {
     quote:
-      'Migrei 100% da operação de propostas para a Propora. O CRM integrado acabou com a bagunça das planilhas.',
+      'Migrei 100% da operação de propostas para a Propostas.ai. O CRM integrado acabou com a bagunça das planilhas.',
     name: 'Camila Rocha',
     role: 'Head de Ops · Lumen',
     initials: 'CR',
@@ -58,7 +58,7 @@ export function Testimonials() {
         className="absolute inset-0 opacity-40"
         style={{
           background:
-            'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(193,251,212,0.05), transparent 70%)',
+            'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(139,92,246,0.05), transparent 70%)',
         }}
       />
       <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
@@ -81,7 +81,7 @@ export function Testimonials() {
               {Array.from({ length: 5 }).map((_, i) => (
                 <Star
                   key={i}
-                  className="h-4 w-4 fill-[#c1fbd4] text-[#c1fbd4]"
+                  className="h-4 w-4 fill-[#a78bfa] text-[#a78bfa]"
                 />
               ))}
             </div>
@@ -105,7 +105,7 @@ export function Testimonials() {
                 {Array.from({ length: 5 }).map((_, j) => (
                   <Star
                     key={j}
-                    className="h-3.5 w-3.5 fill-[#c1fbd4] text-[#c1fbd4]"
+                    className="h-3.5 w-3.5 fill-[#a78bfa] text-[#a78bfa]"
                   />
                 ))}
               </div>
@@ -113,7 +113,7 @@ export function Testimonials() {
                 "{t.quote}"
               </p>
               <div className="mt-5 pt-5 border-t border-white/10 flex items-center gap-3">
-                <div className="h-10 w-10 rounded-full bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center text-black text-xs font-semibold">
+                <div className="h-10 w-10 rounded-full bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center text-black text-xs font-semibold">
                   {t.initials}
                 </div>
                 <div>

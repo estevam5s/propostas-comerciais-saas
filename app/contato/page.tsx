@@ -31,7 +31,7 @@ export default function ContatoPage() {
             {/* Contact info */}
             <div className="space-y-4">
               {[
-                { icon: Mail, label: 'E-mail', value: 'contato@propora.ai' },
+                { icon: Mail, label: 'E-mail', value: 'contato@propostas-comerciais-saas.vercel.app' },
                 { icon: Phone, label: 'Telefone', value: '+55 11 3000-0000' },
                 { icon: MapPin, label: 'Endereço', value: 'Av. Paulista, 1572 — São Paulo, SP' },
                 { icon: MessageSquare, label: 'Chat', value: 'Disponível 9h–18h (BRT)' },

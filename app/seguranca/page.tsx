@@ -61,7 +61,7 @@ export default function SegurancaPage() {
             <Shield className="h-8 w-8 text-[#c1fbd4] mx-auto mb-3" />
             <h3 className="text-white font-medium mb-1">Reportar vulnerabilidade</h3>
             <p className="text-sm text-white/50 mb-3">Encontrou um problema de segurança? Temos um programa de bug bounty.</p>
-            <a href="mailto:security@propora.ai" className="text-[#c1fbd4] hover:underline text-sm">security@propora.ai</a>
+            <a href="mailto:security@propostas-comerciais-saas.vercel.app" className="text-[#c1fbd4] hover:underline text-sm">security@propostas-comerciais-saas.vercel.app</a>
           </div>
         </div>
       </section>
