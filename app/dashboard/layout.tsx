@@ -17,19 +17,27 @@ import {
   Menu,
   X,
   Loader2,
+  Wand2,
+  Terminal,
+  CreditCard,
+  ShieldCheck,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/lib/auth-context';
 import { CommandPalette } from '@/components/dashboard/CommandPalette';
 import { NotificationsDropdown } from '@/components/dashboard/NotificationsDropdown';
 import { UserMenu } from '@/components/dashboard/UserMenu';
+import { PlanUsageWidget } from '@/components/dashboard/PlanUsageWidget';
 
 const navItems = [
   { label: 'Visão geral', href: '/dashboard', icon: LayoutDashboard },
+  { label: 'Gerar com IA', href: '/dashboard/gerar', icon: Wand2 },
   { label: 'Propostas', href: '/dashboard/propostas', icon: FileText },
   { label: 'Clientes', href: '/dashboard/clientes', icon: Users },
   { label: 'Templates', href: '/dashboard/templates', icon: LayoutTemplate },
   { label: 'Analytics', href: '/dashboard/analytics', icon: BarChart3 },
+  { label: 'API & CLI', href: '/dashboard/cli', icon: Terminal },
+  { label: 'Assinatura', href: '/dashboard/assinatura', icon: CreditCard },
   { label: 'Configurações', href: '/dashboard/configuracoes', icon: Settings },
 ];
 
@@ -140,13 +148,13 @@ export default function DashboardLayout({
             <div className="flex items-center gap-2 sm:gap-3">
               <Button
                 size="sm"
-                className="bg-[#c1fbd4] text-black hover:bg-[#c1fbd4]/90 rounded-full gap-1.5"
+                className="bg-gradient-to-r from-[#8b5cf6] to-[#7c3aed] text-white hover:brightness-110 rounded-full gap-1.5"
                 asChild
               >
-                <Link href="/dashboard/propostas">
+                <Link href="/dashboard/gerar">
                   <Sparkles className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">Nova proposta</span>
-                  <span className="sm:hidden">Nova</span>
+                  <span className="hidden sm:inline">Gerar proposta</span>
+                  <span className="sm:hidden">Gerar</span>
                 </Link>
               </Button>
               <NotificationsDropdown />
@@ -192,11 +200,11 @@ function SidebarContent({
     <>
       <div className="h-16 flex items-center gap-2.5 px-5 border-b border-white/10">
         <Link href="/dashboard" onClick={onNavigate} className="flex items-center gap-2.5">
-          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#c1fbd4] to-[#7dd3a0] flex items-center justify-center shadow-glow-green">
-            <Sparkles className="h-4 w-4 text-black" strokeWidth={2.5} />
+          <div className="h-8 w-8 rounded-lg bg-gradient-to-br from-[#a78bfa] to-[#7c3aed] flex items-center justify-center shadow-[0_0_20px_-4px_rgba(139,92,246,0.7)]">
+            <Terminal className="h-4 w-4 text-white" strokeWidth={2.5} />
           </div>
-          <span className="font-display text-lg tracking-tight text-white">
-            Propora
+          <span className="text-lg tracking-tight text-white font-semibold">
+            Propostas<span className="text-[#a78bfa]">.ai</span>
           </span>
         </Link>
         {onNavigate && (
@@ -229,18 +237,7 @@ function SidebarContent({
       </nav>
 
       <div className="p-3 border-t border-white/10">
-        <div className="rounded-xl border border-[#c1fbd4]/20 bg-gradient-to-b from-[#c1fbd4]/[0.06] to-transparent p-4">
-          <div className="flex items-center gap-2 mb-2">
-            <Sparkles className="h-3.5 w-3.5 text-[#c1fbd4]" />
-            <span className="text-xs text-white font-medium">Plano Pro</span>
-          </div>
-          <p className="text-[11px] text-white/50 leading-relaxed mb-3">
-            42 de 100 propostas usadas este mês.
-          </p>
-          <div className="h-1.5 rounded-full bg-white/10 overflow-hidden">
-            <div className="h-full w-[42%] rounded-full bg-gradient-to-r from-[#c1fbd4] to-[#7dd3a0]" />
-          </div>
-        </div>
+        <PlanUsageWidget />
       </div>
     </>
   );
