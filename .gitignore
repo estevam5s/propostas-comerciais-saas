@@ -38,3 +38,7 @@ next-env.d.ts
 # segredos locais (nunca commitar)
 supabase.txt
 .env.local
+
+# macOS FAT junk
+._*
+.DS_Store
