@@ -1,4 +1,5 @@
 import './globals.css';
+import ChatwootLoader from './ChatwootLoader'
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { AuthProvider } from '@/lib/auth-context';
@@ -117,7 +118,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-      </body>
+      <ChatwootLoader /></body>
     </html>
   );
 }
