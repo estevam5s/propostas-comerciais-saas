@@ -8,6 +8,7 @@ import {
   Shield, Terminal, User, Sparkles,
 } from 'lucide-react';
 import { useAuth } from '@/lib/auth-context';
+import { loadTurnstile, ensureHuman, TURNSTILE_SITE_KEY } from '@/lib/turnstile-client';
 
 type Mode = 'login' | 'register';
 
@@ -28,9 +29,14 @@ export default function LoginPage() {
     if (user) router.replace(user.role === 'admin' ? '/admin' : '/dashboard');
   }, [user, router]);
 
+  useEffect(() => { loadTurnstile(); }, []);
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setError(''); setNotice(''); setLoading(true);
+    setError(''); setNotice('');
+    const human = await ensureHuman();
+    if (!human.ok) { setError(human.reason ?? 'Verificação anti-robô falhou.'); return; }
+    setLoading(true);
     const result = mode === 'login'
       ? await login(email, password)
       : await register(email, password, nome);
@@ -151,6 +157,10 @@ export default function LoginPage() {
                   className="rounded-lg border border-[#a78bfa]/25 bg-[#a78bfa]/10 px-4 py-3 text-xs text-[#c4b5fd]">{notice}</motion.div>
               )}
             </AnimatePresence>
+
+            {TURNSTILE_SITE_KEY && (
+              <div className="cf-turnstile" data-sitekey={TURNSTILE_SITE_KEY} data-theme="dark" data-language="pt-br" data-size="flexible" />
+            )}
 
             <button type="submit" disabled={loading}
               className="group w-full h-11 rounded-lg bg-gradient-to-r from-[#8b5cf6] to-[#7c3aed] text-white font-medium text-sm hover:brightness-110 transition flex items-center justify-center gap-2 disabled:opacity-60 shadow-[0_0_24px_-6px_rgba(139,92,246,0.7)]">
